@@ -1,0 +1,99 @@
+[
+  {
+    "id": 1,
+    "name": "Ayesha Khan",
+    "role": "Frontend Developer",
+    "bio": "Ayesha builds scalable UI systems and ensures every feature remains user-friendly across devices. She enjoys mentoring juniors and turning design ideas into pixel-perfect interfaces.",
+    "skills": ["HTML5", "CSS3", "JavaScript", "Responsive Design", "Accessibility"],
+    "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=900&q=80",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/",
+      "github": "https://github.com/",
+      "twitter": "https://x.com/"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Usman Tariq",
+    "role": "Backend Engineer",
+    "bio": "Usman focuses on API performance, clean architecture, and secure integrations. He works closely with frontend and QA teams to ensure stable feature delivery in every sprint.",
+    "skills": ["Node.js", "REST APIs", "Database Design", "Authentication", "Testing"],
+    "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=900&q=80",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/",
+      "github": "https://github.com/"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Sara Ahmed",
+    "role": "UI/UX Designer",
+    "bio": "Sara leads user experience research and crafts intuitive product flows. She collaborates with product and engineering to deliver interfaces that are both beautiful and practical.",
+    "skills": ["Figma", "Wireframing", "Prototyping", "Design Systems", "User Research"],
+    "image": "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=900&q=80",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/",
+      "twitter": "https://x.com/"
+    }
+  },
+  {
+    "id": 4,
+    "name": "Bilal Raza",
+    "role": "QA Automation Engineer",
+    "bio": "Bilal designs robust test automation pipelines and tracks product quality metrics. He ensures releases are reliable through end-to-end validation and regression testing.",
+    "skills": ["Automation Testing", "Cypress", "Selenium", "Bug Tracking", "CI/CD"],
+    "image": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=900&q=80",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/",
+      "github": "https://github.com/"
+    }
+  },
+  {
+    "id": 5,
+    "name": "Hina Malik",
+    "role": "Project Manager",
+    "bio": "Hina coordinates cross-functional teams, manages sprint planning, and keeps delivery timelines aligned with business goals. She is known for clear communication and risk management.",
+    "skills": ["Agile", "Scrum", "Stakeholder Management", "Planning", "Team Leadership"],
+    "image": "https://images.unsplash.com/photo-1544723795-3fb6469f5b39?auto=format&fit=crop&w=900&q=80",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/",
+      "twitter": "https://x.com/"
+    }
+  },
+  {
+    "id": 6,
+    "name": "Farhan Ali",
+    "role": "DevOps Engineer",
+    "bio": "Farhan automates deployments and maintains cloud infrastructure to ensure fast, reliable, and secure releases. He continuously improves observability and system performance.",
+    "skills": ["Docker", "Kubernetes", "AWS", "CI/CD", "Monitoring"],
+    "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=900&q=80",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/",
+      "github": "https://github.com/"
+    }
+  },
+  {
+    "id": 7,
+    "name": "Mahnoor Fatima",
+    "role": "Content Strategist",
+    "bio": "Mahnoor crafts product messaging and documentation that helps users quickly understand features and value. She works with design and marketing to keep communication consistent.",
+    "skills": ["Content Writing", "SEO", "Brand Voice", "Documentation", "Editing"],
+    "image": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=900&q=80",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/",
+      "twitter": "https://x.com/"
+    }
+  },
+  {
+    "id": 8,
+    "name": "Hamza Iqbal",
+    "role": "Data Analyst",
+    "bio": "Hamza transforms raw product and customer data into actionable insights for better business decisions. He builds dashboards and reports that support both technical and non-technical teams.",
+    "skills": ["SQL", "Power BI", "Data Visualization", "Analytics", "Reporting"],
+    "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=900&q=80",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/",
+      "github": "https://github.com/"
+    }
+  }
+]
